@@ -2,7 +2,7 @@
 NetPractice is part of the 42 curriculum. In this project, the exercises focus on solving networking problems to make a network run.
 
 ## Introduction
-This README focuses only on subnetting and IP addressing, covering essential concepts and practical examples. It assumes prior knowledge of fundamental networking principles, including binary notation, IPv4, IPv6, and networking models like OSI and TCP/IP .
+This README focuses only on subnetting and IP addressing, covering essential concepts and practical examples. It assumes prior knowledge of fundamental networking principles, including binary notation, IPv4, IPv6, LAN, and networking models like OSI and TCP/IP .
 
 For more inquiries i could suggest these books :
 - [Internet Protocol (IP) Addressing by Mahdi Saleh](https://www.studocu.com/ro/document/universitatea-politehnica-din-timisoara/comunicatii-de-date/ip-book-internet-protocol/77064771)
@@ -22,7 +22,7 @@ A switch is a device that connects multiple hosts in a LAN segment using MAC add
 ## Router
 A router is a device that forwards data between networks using IP addresses.
 ![image](pic/router.png)
-🚨 there is a big difference between <span style="font-size:18px; font-weight:bold;">router</span> and <span style="font-size:18px; font-weight:bold;">WIFI router</span> which we commonly use in homes. Otherwise, routers are typically found in companies.
+🚨
 
 ## Routing
 
