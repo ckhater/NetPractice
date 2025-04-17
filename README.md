@@ -12,8 +12,8 @@ For more inquiries i could suggest these books :
 ## Table of Contents
 * [Switch](#switch)
 * [Router](#router)
-* [Routing](#routing)
 * [IP Addressing](#ip-addressing)
+* [Routing table](#routing-table)
 * [Subnetting](#subnetting)
 
 ## Switch
@@ -21,11 +21,19 @@ A switch is a device that connects multiple hosts in a LAN segment using MAC add
 ![image](pic/pngegg.png)
 ## Router
 A router is a device that forwards data between networks using IP addresses.
-![image](pic/router.png)
-🚨
 
-## Routing
+![image](pic/router.png)
+
+🚨There is a big difference between a **router** and a **home router** because a home router usually combines multiple functions into one device, such as a switch, firewall, and Wi-Fi access point.
 
 ## IP Addressing
-
 ## Subnetting
+## Routing table 
+
+Every router has a routing table that acts as a map to determine where to send data and choose the best path.
+
+In this project, we are only interested in two concepts related to the routing table:
+* **Destination network** :
+* **Next hop** :
+![image](pic/tabroute.png)
+
