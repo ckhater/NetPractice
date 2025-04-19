@@ -12,7 +12,7 @@ For more inquiries i could suggest these books :
 ## Table of Contents
 * [Switch](#switch)
 * [Router](#router)
-* [IP Addressing](#ip-addressing)
+* [IP Addressing and Subnetting](#ip-addressing-and-subnetting)
 * [Routing table](#routing-table)
 * [Subnetting](#subnetting)
 
@@ -26,8 +26,11 @@ A router is a device that forwards data between networks using IP addresses.
 
 🚨There is a big difference between a **router** and a **home router** because a home router usually combines multiple functions into one device, such as a switch, firewall, and Wi-Fi access point.
 
-## IP Addressing
-## Subnetting
+## IP Addressing and Subnetting
+🟢**IP addressing** and **subnetting** are combined in this part because of their strong interconnection and to avoid redundancy.
+* **IP addressing** : is the method used to assign unique IP addresses to devices on a network so they can communicate with each other.
+* **Subnetting** : is a technique used to divide a larger IP network into smaller, more manageable sub-networks (subnets), improving efficiency, security, and traffic management.
+
 ## Routing table 
 
 Every router has a routing table that acts as a map to determine where to send data and choose the best path.
@@ -35,5 +38,6 @@ Every router has a routing table that acts as a map to determine where to send d
 In this project, we are only interested in two concepts related to the routing table:
 * **Destination network** :
 * **Next hop** :
+
 ![image](pic/tabroute.png)
 
