@@ -33,11 +33,13 @@ A router is a device that forwards data between networks using IP addresses.
 
 ## Routing table 
 
-Every router has a routing table that acts as a map to determine where to send data and choose the best path.
+Every router  has a routing table that acts as a map to determine where to send data and choose the best path.
 
 In this project, we are only interested in two concepts related to the routing table:
 * **Destination network** :
 * **Next hop** :
 
 ![image](pic/tabroute.png)
+
+🔴Routing tables are not just relevant to routers they are also used by regular machines. You can check a machine’s routing table using commands like ```ip route show``` or ```netstat -rn```.
 
