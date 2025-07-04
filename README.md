@@ -17,10 +17,11 @@ For more inquiries i could suggest these books :
 
 <!-- *****************************Part1*******************************************-->
 ## IP Addressing and Subnetting
-🟢An IP address consists of two key parts: the **Network ID**: identifies the network, and the **Host ID**: identifies the device within that network. These components form the basis connecting IP addressing and subnetting.Because of this connection, **IP addressing** and **subnetting** work together closely to optimize network structure and prevent waste of IP addresses.
+🟢An IP address consists of two key parts: the **Network ID** which identifies the network, and the **Host ID** which identifies the device within that network.
+ These components form the basis connecting IP addressing and subnetting.Because of this connection, **IP addressing** and **subnetting** work together closely to optimize network structure and prevent waste of IP addresses.
 * **Subnetting** : is a technique used to divide a larger IP network into smaller sub-networks (subnets), allowing for efficient use of IP address space, easier network management and improved control over traffic flow within different segments of the network.
-* **IP addressing** : is the method used to assign unique IP addresses to devices on a network so they can communicate with each other also this notation has two types **Classful Addressing** wich and **classless Addressing** also known as **CIDR**(Classless Inter-Domain Routing).
- 
+* **IP addressing** : is the method used to assign unique IP addresses to devices on a network so they can communicate with each other also this method has two types **Classful Addressing** wich and **classless Addressing** also known as **CIDR**(Classless Inter-Domain Routing).
+
 
 
 
