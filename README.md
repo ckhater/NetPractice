@@ -25,8 +25,6 @@
   * [Longest Prefix Match](#longest-prefix-match)
   * [Default Route](#default-route)
 * [Common Mistakes](#common-mistakes)
-* [References](#references)
-* [License / 42 Note](#license--42-note)
 
 ---
 
@@ -207,11 +205,3 @@ The **default route** (`0.0.0.0/0`) matches every destination. It is used as a f
 | Using network/broadcast as host IP | Invalid host address | Pick an address inside the usable range only |
 | Overlapping subnets | Two networks claim the same IP range | Routing becomes ambiguous; packets go to the wrong router or are dropped. Use non-overlapping address blocks and audit all subnets before configuring routes. |
 
----
-
-## References
-
-* [Internet Protocol (IP) Addressing by Mahdi Saleh](https://www.studocu.com/ro/document/universitatea-politehnica-din-timisoara/comunicatii-de-date/ip-book-internet-protocol/77064771)
-* [IP Address Management Principles and Practice by Timothy Rooney](https://www.miralishahidi.ir/resources/9780470585870_IP_Address_Management_Principles_and_Practice.pdf)
-* CIDR / Subnetting guides (RFC 4632, RFC 1817)
-* `man ip`, `man route`, `man ping`, `man traceroute`
