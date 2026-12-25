@@ -53,10 +53,10 @@ Before diving in, you should be comfortable with:
 * The OSI model and the TCP/IP model
 * MAC addresses (Layer 2) vs. IP addresses (Layer 3)
 
-Suggested reading:
+Suggested reading these books:
 
-* [Internet Protocol (IP) Addressing by Mahdi Saleh](https://www.studocu.com/ro/document/universitatea-politehnica-din-timisoara/comunicatii-de-date/ip-book-internet-protocol/77064771)
-* [IP Address Management Principles and Practice by Timothy Rooney](https://www.miralishahidi.ir/resources/9780470585870_IP_Address_Management_Principles_and_Practice.pdf)
+* ####  `Internet Protocol (IP) Addressing by Mahdi Saleh`
+* ####  `IP Address Management Principles and Practice by Timothy Rooney`
 
 ---
 
